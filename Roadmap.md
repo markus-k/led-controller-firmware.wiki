@@ -20,4 +20,5 @@
 * [ ] Finish all topics
 * [ ] MQTT provisioning (broker + prefix)
 * [ ] Handle MQTT disconnects
-
+* [ ] TLS
+* [ ] Authentication
