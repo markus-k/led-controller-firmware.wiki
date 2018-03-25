@@ -18,6 +18,6 @@
 * [x] Subscribe to topics
 * [x] Publish messages
 * [ ] Finish all topics
-* [ ] MQTT provisioning
+* [ ] MQTT provisioning (broker + prefix)
 * [ ] Handle MQTT disconnects
 
