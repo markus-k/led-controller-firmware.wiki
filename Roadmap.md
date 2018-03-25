@@ -1,0 +1,23 @@
+# Firmware roadmap
+
+## General features
+* [x] Make 'em light up
+* [ ] Use EEPROM for non-volatile config
+* [ ] Fading (color) transitions
+
+## Networking
+### WiFi
+* [x] WiFi connectivity
+* [ ] WiFi provisioning
+* [ ] Handle WiFi disconnects
+* [ ] DNS support
+* [ ] mDNS support?
+
+### MQTT
+* [x] Connect to MQTT broker
+* [x] Subscribe to topics
+* [x] Publish messages
+* [ ] Finish all topics
+* [ ] MQTT provisioning
+* [ ] Handle MQTT disconnects
+
