@@ -17,6 +17,7 @@
 * [x] Connect to MQTT broker
 * [x] Subscribe to topics
 * [x] Publish messages
+* [ ] Publish state on startup
 * [ ] Finish all topics
 * [ ] MQTT provisioning (broker + prefix)
 * [ ] Handle MQTT disconnects
