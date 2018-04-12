@@ -4,6 +4,13 @@
 * [x] Make 'em light up
 * [ ] Use EEPROM for non-volatile config
 * [ ] Fading (color) transitions
+* [ ] Watchdog(s)
+
+## EEPROM configuration
+* [x] Implement eeprom driver
+* [x] Implement config read/write functions
+* [ ] Use eeprom configuration
+* [ ] Update eeprom configuration
 
 ## Networking
 ### WiFi
